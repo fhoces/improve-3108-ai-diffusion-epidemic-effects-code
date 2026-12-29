@@ -1,0 +1,115 @@
+result	check	ours	expected
+PASS	toy deepAI F1	1.0	1.0
+PASS	toy deepAI F2	0.0	0.0
+PASS	toy deepAI F3	0.0	0.0
+PASS	toy deepAI F4	1.0	1.0
+PASS	toy deepAI F5	0.0	0.0
+PASS	toy supAI F1	1.0	1.0
+PASS	toy supAI F2	1.0	1.0
+PASS	toy supAI F3	0.0	0.0
+PASS	toy supAI F4	0.0	0.0
+PASS	toy supAI F5	0.0	0.0
+PASS	toy AI F1	1.0	1.0
+PASS	toy AI F2	1.0	1.0
+PASS	toy AI F3	0.0	0.0
+PASS	toy AI F4	1.0	1.0
+PASS	toy AI F5	0.0	0.0
+PASS	toy AI_reg F1	0.0	0.0
+PASS	toy AI_reg F2	0.5	0.5
+PASS	toy AI_reg F3	0.5	0.5
+PASS	toy AI_reg F4	0.0	0.0
+PASS	toy AI_reg F5	1.0	1.0
+PASS	toy AI_sec F1	0.5	0.5
+PASS	toy AI_sec F2	1.0	1.0
+PASS	toy AI_sec F3	0.0	0.0
+PASS	toy AI_sec F4	0.5	0.5
+PASS	toy AI_sec F5	0.0	0.0
+PASS	toy links_count F1	3.0	3.0
+PASS	toy links_count F2	2.0	2.0
+PASS	toy links_count F3	3.0	3.0
+PASS	toy links_count F4	1.0	1.0
+PASS	toy links_count F5	1.0	1.0
+PASS	toy deepAIshare F1	0.0	0.0
+PASS	toy deepAIshare F2	1.0	1.0
+PASS	toy deepAIshare F3	0.6666666666666666	0.6666666666666666
+PASS	toy deepAIshare F4	0.0	0.0
+PASS	toy deepAIshare F5	0.0	0.0
+PASS	toy supAIshare F1	0.6666666666666666	0.6666666666666666
+PASS	toy supAIshare F2	1.0	1.0
+PASS	toy supAIshare F3	0.3333333333333333	0.3333333333333333
+PASS	toy supAIshare F4	0.0	0.0
+PASS	toy supAIshare F5	0.0	0.0
+PASS	toy deepAIrecshare F1	0.0	0.0
+PASS	toy deepAIrecshare F2	0.5	0.5
+PASS	toy deepAIrecshare F3	0.0	0.0
+PASS	toy deepAIrecshare F4	0.0	0.0
+PASS	toy deepAIrecshare F5	0.0	0.0
+PASS	toy supAIrecshare F1	0.3333333333333333	0.3333333333333333
+PASS	toy supAIrecshare F2	0.5	0.5
+PASS	toy supAIrecshare F3	0.0	0.0
+PASS	toy supAIrecshare F4	0.0	0.0
+PASS	toy supAIrecshare F5	0.0	0.0
+PASS	toy cogn_mean F1	0.35355339059327373	0.35355339059327373
+PASS	toy cogn_mean F2	0.0	0.0
+PASS	toy cogn_mean F3	0.2357022603955158	0.2357022603955158
+PASS	toy cogn_mean F4	0.7071067811865475	0.7071067811865475
+PASS	toy cogn_mean F5	0.0	0.0
+PASS	toy geo_mean F1	0.5	0.5
+PASS	toy geo_mean F2	1.0	1.0
+PASS	toy geo_mean F3	0.33333333333333326	0.3333333333333333
+PASS	toy geo_mean F4	0.0	0.0
+PASS	toy geo_mean F5	1.0	1.0
+PASS	toy degree_ai F1	1.0	1.0
+PASS	toy degree_ai F2	0.5	0.5
+PASS	toy degree_ai F3	1.0	1.0
+PASS	toy degree_ai F4	0.5	0.5
+PASS	toy degree_ai F5	0.0	0.0
+PASS	toy betw_all F1	0.6	0.6
+PASS	toy betw_all F2	0.0	0.0
+PASS	toy betw_all F3	1.0	1.0
+PASS	toy betw_all F4	0.0	0.0
+PASS	toy betw_all F5	0.0	0.0
+PASS	toy close_all F1	0.6249999999999999	0.6249999999999999
+PASS	toy close_all F2	0.0	0.0
+PASS	toy close_all F3	1.0	1.0
+PASS	toy close_all F4	0.15625000000000003	0.15625000000000003
+PASS	toy close_all F5	0.15625000000000003	0.15625000000000003
+PASS	toy lnsize F1	2.302585092994046	2.302585092994046
+PASS	toy lnsize F2	0.0	0.0
+PASS	toy lnsize F3	1.0986122886681098	1.0986122886681098
+PASS	toy lnsize F4	4.605170185988092	4.605170185988092
+PASS	toy lnsize F5	1.6094379124341003	1.6094379124341003
+PASS	toy lnage F1	2.302585092994046	2.302585092994046
+PASS	toy lnage F2	3.091042453358316	3.091042453358316
+PASS	toy lnage F3	1.0986122886681098	1.0986122886681098
+PASS	toy lnage F4	4.605170185988092	4.605170185988092
+PASS	toy lnage F5	1.6094379124341003	1.6094379124341003
+PASS	toy urban_d F1	1.0	1.0
+PASS	toy urban_d F2	0.0	0.0
+PASS	toy urban_d F3	1.0	1.0
+PASS	toy urban_d F4	0.0	0.0
+PASS	toy urban_d F5	1.0	1.0
+PASS	independent loops: firms that differ, deepAI	0.0	0.0
+PASS	independent loops: firms that differ, AI_reg	0.0	0.0
+PASS	independent loops: firms that differ, AI_sec	0.0	0.0
+PASS	independent loops: firms that differ, deepAIshare	0.0	0.0
+PASS	independent loops: firms that differ, deepAIrecshare	0.0	0.0
+PASS	independent loops: firms that differ, degree_ai	0.0	0.0
+PASS	independent loops: firms that differ, geo_mean	0.0	0.0
+PASS	independent loops: firms that differ, cogn_mean (300 firms)	0.0	0.0
+PASS	independent loops: firms that differ, close_all (largest component)	0.0	0.0
+PASS	independent loops: firms with close_all = largest component	6421.0	6421.0
+PASS	independent loops: firms that differ, betw_all (exact)	0.0	0.0
+PASS	column 4 parameter count (constant, 10 terms, A*38 and NUTS1 dummies)	60.0	60.0
+PASS	column 4 N (firms with links and complete variables)	6833.0	6833.0
+PASS	R glm column 4 coefficient AI_sec	6.29567	6.29567
+PASS	R sandwich HC0 column 4 s.e. AI_sec	1.003266	1.003266
+PASS	R glm column 4 coefficient AI_reg	5.998517	5.998517
+PASS	R sandwich HC0 column 4 s.e. AI_reg	0.835249	0.8352486
+PASS	R glm column 4 coefficient deepAIshare	3.42005	3.42005
+PASS	R sandwich HC0 column 4 s.e. deepAIshare	0.262367	0.2623666
+PASS	R glm column 4 log likelihood	-1795.041998	-1795.042
+PASS	built-in effect recovered, column 3 AI_sec: z above 2	1.0	1.0
+PASS	built-in effect recovered, column 3 AI_reg: z above 2	1.0	1.0
+PASS	built-in effect recovered, column 4 deepAIshare: z above 2	1.0	1.0
+PASS	built-in effect recovered, column 10 degree_ai: z above 2	1.0	1.0

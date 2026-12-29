@@ -1,0 +1,6 @@
+PASS (caught)	planted: Eq. 2 without subtracting the focal firm	10 checks failed, first: toy AI_reg F1
+PASS (caught)	planted: links merged on a wrong key (target id shifted by one row)	39 checks failed, first: toy links_count F2
+PASS (caught)	planted: deepAIshare divided by AI links instead of all links	8 checks failed, first: toy deepAIshare F2
+PASS (caught)	planted: firm flag from most paragraphs instead of at least one	13 checks failed, first: toy deepAI F1
+PASS (caught)	planted: region dummies at NUTS3, the unit of AI_reg	the chain stopped: numpy.linalg.LinAlgError: Singular matrix
+PASS (caught)	planted: closeness on the whole network instead of its largest component	2 checks failed, first: independent loops: firms that differ, close_all (largest component)

@@ -1,0 +1,5 @@
+file	holder and public address	date	sha256
+firms.csv	ORBIS (Bureau van Dijk, Moody's), web addresses and firm data of economically active firms in Germany, Austria and Switzerland, 2022 extract; licence. NUTS3 code, NACE Rev.2 code, geocode and municipality population from the same records or the ISTARI.AI webAI data; InnoProb from the webAI data (ISTARI.AI, paid subscription or research collaboration, https://istari.ai)	not obtained	-
+paragraphs.csv	ISTARI.AI webAI data or the authors: keyword paragraphs of firm websites scraped in the first quarter of 2022 with the deep AI probability of the authors' classifier (not published); not public	not obtained	-
+links.csv	ISTARI.AI webAI data or the authors: within-sample firm hyperlinks, first quarter of 2022; not public	not obtained	-
+subpage_index.csv, subpage_vectors.npy	the authors: sentence-transformer vectors of firm sub-pages (computable from the scraped texts with a public MiniLM model, but the texts are not public)	not obtained	-

@@ -1,0 +1,28 @@
+switch	value	place in the paper
+DEEP_THRESHOLD	0.5	section 3.1.1; supplement p.4 (logistic regression head; threshold not stated)
+FIRM_RULE	any	section 3.1.1 (at least one deep paragraph; printed)
+REGION_UNIT	nuts3	section 3.2.2.2 (NUTS3; printed)
+SECTOR_DIGITS	3	section 3.2.2.2 (NACE 3-digit; printed)
+MIM_ADOPTER	deep	sections 3.1 and 3.2.2.2 (adopter = deep) against the note of Fig. 2 (AI-positive)
+MIM_LEAVE_ONE_OUT	True	Eq. 2 (printed)
+SINGLETON_RATE	0.0	not stated; Table 3 has 1,140,494 values
+DROP_SELF_LINKS	True	section 3.2.2.3 (not stated)
+DEDUPE_LINKS	True	section 3.2.2.3 (not stated)
+LINK_COUNTING	directed	section 3.2.2.3; Table 3 maxima (0.50 for rec shares)
+SUP_EXCLUDES_DEEP	False	Table 1; note of Fig. A.2
+COGN_FORM	similarity	section 3.2.2.4: text (cosine similarity) against Eq. 4 (1 minus cosine)
+COGN_NORMALISE	clip	section 3.2.2.4 (normalized to (0;1)); Table 3 range 0.00 to 0.95
+GEO_NORMALISE	firm_minmax	section 3.2.2.4 (inverted, normalized); Table 3 range 0.00 to 1.00
+AI_NETWORK_RULE	edge_touches_ai	section 3.2.2.5 (sub-graph filtering)
+DEGREE_NORMALISE	max	Table 1 (normalized 0 to 1); Table 3 maximum 1.00
+BETWEENNESS_NORMALISE	max	Table 1 (normalized 0 to 1); Table 3 maximum 1.00
+BETWEENNESS_K	None	not in the paper (speed only)
+CLOSENESS_NORMALISE	minmax	section 3.2.2.5 (largest component); Table 3 range 0.00 to 1.00
+REFERENCE_YEAR	2022	Table 1 (current year minus founding year); section 3.1.1 (2022)
+URBAN_POP	50000	Table 1 (population >= 50,000; printed)
+REQUIRE_LINK	True	section 3 (380,805 firms with links)
+COMMON_SAMPLE	True	Table 4 (same N in columns 1 to 10 and 12)
+SECTOR_FE	a38	Eq. 1 and Table 4 (Sector: Yes; level not stated; AIC implies 60 dummies with region)
+REGION_FE	nuts1	Eq. 1 and Table 4 (Region: Yes; level not stated)
+ROBUST_SE	HC0	Table 4 note (robust standard errors; type not stated)
+MAX_ITER	100	not in the paper

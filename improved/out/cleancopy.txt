@@ -1,0 +1,6 @@
+same table4.tsv
+same fit.tsv
+same ame.tsv
+same firm_variables.csv
+same build_log.tsv
+same choices.tsv
