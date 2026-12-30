@@ -5,8 +5,8 @@
 | Study | Epidemic effects in the diffusion of emerging digital technologies: evidence from artificial intelligence adoption |
 | Authors | Johannes Dahlke, Mathias Beck, Jan Kinne, David Lenz, Robert Dehghan, Martin Wörter and Bernd Ebersberger, 2024 |
 | Version used | Research Policy 53(2), article 104917, version of record, https://doi.org/10.1016/j.respol.2023.104917, with its supplementary material |
-| Census score before | 3 of 7: method described in detail; the authors publish their web scraper, and no data and no code of the analysis |
-| Census score after | 4 of 7: code of ours from the paper, from the firm records to the 13 models of Table 4; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; the authors publish their web scraper, and no data and no code of the analysis |
+| Census score after | 3 of 6: code of ours from the paper, from the firm records to the 13 models of Table 4; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 8.16 dollars at API list prices: 4.57 for the searches, the code and its checks and 3.59 for the second check and this repository |
